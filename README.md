@@ -1,17 +1,19 @@
-# About
+# Wallpaper Creator
 
-Simple code using requests to Stability AI, it's way more faster than others
+Small CLI that turns a text prompt into a wallpaper **at the exact resolution of your screen**, using the Stability AI image API.
 
+## Why
 
-# Why
+Chat assistants can generate images, but not at an arbitrary width × height. Calling the image API directly is faster and gives full control of the size.
 
-I know that GPT, Gemini or Copilot have the same hability, but this code delivers it faster.
+## Run it
 
-Sometimes I need few images to structure a site, just to see if fits great.
+```bash
+pip install requests
+export key=<your Stability AI key>
+python main.py   # asks for width, height and a description, saves wallpaper.png
+```
 
-I was tired of looking for online options, so I created this code that generate any type of image that I need.
+## Stack
 
-
-# How to try?
-
-Create an account at "https://platform.stability.ai/", click on Use API, create your on API Key and try in the code.
+Python · requests · Stability AI (Stable Image Core)
